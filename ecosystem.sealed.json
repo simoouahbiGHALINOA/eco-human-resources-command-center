@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-human-resources-command-center",
+  "iv": "hoDmU-MCr4rzktiX",
+  "authTag": "NwNBFPixAagf9oNrrcZEBA",
+  "ciphertext": "_ViB3GQXnbpzLG-FZHt3dmxnDucd-S7GTTKFAIOG8Q95N86ynVtD1J67OntaEsdneExQ7DqqMsAqww5TOpiEzSD12bsaqtenfcngeAS30XcPzt0i5dpdEwtxIn4mA1aQ_T9_oAtnZc9J4b4iRmt9uQ_wQb_fujZdgfUV8ISJhLlW8kVgTg1vq2pTy3UEkzVq-ux0WnSGvmrmWdTtQPS3678p4WFX6lnMBid5kiL5c81K59-NxeKyn4lfGdg0H8xd1QL1jwH7gb5-cpYy-BulR7rpDZ0OJYwYc87AYQORLcOxUMzkGbidjOiCVTI4C-5Dh6Pexf_fPfS0_kxRTRmIH1-ni1qPUcEKPHzo38amTcp8f4SRQglt1dtoDedQI5W1rxa81KjHT4_vbbjWYcz_qRUaDBWmnfvXeSr4SlZCkOq7xiaJcWod5lX_ryXYTV_W364jYb9qemfHCWvftY69uAWombzD9-ZVKjgY1gmcjanpL5Ufz0Wymrguh9EVf30rQeS0pL9wUZvMgmns1rrVIoSDyubJR9dcvAb9jo9fFslop0Ieg2GgPU9aOgAoc8u4PrNRwyibUjzpYr7SWnDpOWe3HQk9kdBty3tzP3ccais7Runf22DFrBD2z61JT15kBPrjJCQklkF8k4SvTy4PwkEdnVhPa40YDMe0bGdUR4f-3zjaJkGBr6_OYdslagf_lle9VUcOdnyvkRJr3Z7Qj9YmUeN3ufEikPSftuBI2DJ21E1Qx1YcCb5dFh74iwuV_tsxQ1MC0qRieXd-2_1zgsy-uu9Affw-ZduKjw",
+  "encryptedAt": "2026-12-11T08:29:42.090Z"
+}
