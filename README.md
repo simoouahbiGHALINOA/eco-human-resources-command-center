@@ -95,3 +95,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-human-resources-command-center) | [README](https://github.com/simoouahbiGHALINOA/eco-human-resources-command-center#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-human-resources-command-center/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Human Resources Command Center
+
+**About 🧭:** Go command center for hiring, leave, staffing, 🎛️ performance and employee-service operations. | ECO-SYS
+
+📊 **Website:** [https://simoouahbighalinoa.github.io/eco-human-resources-command-center/](https://simoouahbighalinoa.github.io/eco-human-resources-command-center/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧁
+
+🦦 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
